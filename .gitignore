@@ -1,0 +1,4 @@
+.venv/
+supervised/data/
+self-supervised/data/
+reinforcement/data/
